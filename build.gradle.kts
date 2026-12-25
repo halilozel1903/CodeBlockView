@@ -1,10 +1,10 @@
 plugins {
-    id("com.android.library") version "9.4.0"
+    id("com.android.library") version "9.5.3"
     `maven-publish`
 }
 
 group = "com.github.halilozel1903"
-version = "1.0.0"
+version = "1.0.1"
 
 android {
     namespace = "com.halilozel.codeblockview"
@@ -20,7 +20,7 @@ android {
 
 dependencies {
     api("com.google.android.material:material:1.14.0")
-    implementation("androidx.core:core-ktx:1.19.0")
+    implementation("androidx.core:core-ktx:1.20.0")
     testImplementation("junit:junit:4.13.2")
 }
 
